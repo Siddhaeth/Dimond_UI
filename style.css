@@ -1,0 +1,83 @@
+/* Basic reset & fonts */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#020206;
+  --deep:#05060a;
+  --gold:#d4af37;
+  --ice:#a6e6ff;
+  --silver:#ffffff;
+}
+body{
+  font-family:Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  background:linear-gradient(180deg,var(--bg) 0%, #07070b 60%);
+  color:#eef0f6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  min-height:100vh;
+}
+
+/* header */
+.site-header{
+  position:fixed;left:0;right:0;top:0;z-index:80;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:14px 32px;background:rgba(0,0,0,0.35);backdrop-filter:blur(6px);
+  border-bottom:1px solid rgba(255,255,255,0.03);
+}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-icon{font-size:26px}
+.brand-text .name{font-weight:700;color:var(--gold)}
+.brand-text .tag{font-size:12px;color:rgba(255,255,255,0.6)}
+nav a{color:rgba(255,255,255,0.85);text-decoration:none;margin-left:18px;font-weight:600}
+nav a:hover{color:var(--gold)}
+
+/* hero */
+.hero{
+  display:flex;gap:30px;align-items:center;justify-content:center;
+  padding:120px 40px 60px;min-height:80vh;
+}
+.hero-left{flex:1;max-width:540px}
+.hero-left h1{font-size:48px;color:var(--gold);letter-spacing:1px;margin-bottom:10px}
+.slogan{font-size:20px;color:#fff;margin-bottom:8px}
+.sub{color:rgba(255,255,255,0.7);margin-bottom:20px}
+.cta-row{display:flex;gap:12px;margin-top:12px}
+.btn{
+  padding:12px 18px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);
+  cursor:pointer;font-weight:700;letter-spacing:0.3px
+}
+.btn.primary{background:var(--gold);color:#091015;border:none;box-shadow:0 6px 30px rgba(212,175,55,0.14)}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.12)}
+
+/* hero right / canvas container */
+.hero-right{flex:1;display:flex;align-items:center;justify-content:center}
+.diamond-canvas{
+  width:520px;height:520px;max-width:85vw;max-height:85vw;border-radius:18px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  box-shadow: 0 8px 40px rgba(2,6,10,0.7), inset 0 1px 0 rgba(255,255,255,0.02);
+  border:1px solid rgba(255,255,255,0.04);
+}
+
+/* simple sections */
+.section{padding:60px 24px;text-align:center}
+.cards{display:flex;gap:20px;justify-content:center;margin-top:18px}
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  padding:22px;border-radius:12px;min-width:180px;border:1px solid rgba(255,255,255,0.04)
+}
+
+/* contact form */
+.contact-form{max-width:520px;margin:18px auto;display:flex;flex-direction:column;gap:12px}
+.contact-form input,.contact-form textarea{
+  background:transparent;border:1px solid rgba(255,255,255,0.07);padding:12px;border-radius:8px;color:#fff;outline:none;
+}
+.contact-form textarea{min-height:110px;resize:vertical}
+
+/* footer */
+.site-footer{text-align:center;padding:22px;color:rgba(255,255,255,0.5);border-top:1px solid rgba(255,255,255,0.02)}
+
+/* responsive */
+@media (max-width:900px){
+  .hero{flex-direction:column;padding-top:100px}
+  .hero-left{order:2;text-align:center}
+  .hero-right{order:1;margin-bottom:20px}
+  .diamond-canvas{max-width:90vw;max-height:90vw;height:420px}
+}

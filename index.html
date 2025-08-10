@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SK Group — Diamond Excellence</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-icon">💎</div>
+      <div class="brand-text">
+        <div class="name">SK Group</div>
+        <div class="tag">Siddharth Kale — Crafted Brilliance</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <h1>SK Group</h1>
+        <p class="slogan">Where Every Diamond Tells a Story — Shine with Confidence</p>
+        <p class="sub">Crafting Brilliance Since Day One</p>
+        <div class="cta-row">
+          <button class="btn primary" onclick="scrollToSection('contact')">Shine with Us</button>
+          <button class="btn ghost" onclick="scrollToSection('services')">Explore Services</button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- Single canvas that draws three diamonds -->
+        <canvas id="diamondCanvas" class="diamond-canvas" aria-label="Rotating diamonds"></canvas>
+      </div>
+    </section>
+
+    <!-- Small sections for structure -->
+    <section id="about" class="section">
+      <h2>About SK Group</h2>
+      <p>SK Group specializes in premium diamonds and bespoke jewelry — handcrafted quality, honest sourcing, and shining results.</p>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Our Services</h2>
+      <div class="cards">
+        <div class="card">Premium Diamonds</div>
+        <div class="card">Custom Jewelry</div>
+        <div class="card">Luxury Collections</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <p>Reach out to create your next heirloom.</p>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks!');">
+        <input placeholder="Your name" required/>
+        <input type="email" placeholder="Email" required/>
+        <textarea placeholder="Message"></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 SK Group — Crafted with Passion
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
